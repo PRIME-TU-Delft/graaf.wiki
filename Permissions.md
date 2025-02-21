@@ -1,5 +1,4 @@
-The following are the current roles and their permissions. Fields with a question mark are uncertain.
-
+The following are the current roles and their permissions.
 
 |                                | Superadmin | Program admin | Program editor | Course admin | Course editor |  User | Stranger |
 |--------------------------------|:----------:|:-------------:|:--------------:|:------------:|:-------------:|:-----:|:--------:|
