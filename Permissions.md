@@ -1,8 +1,7 @@
 The following are the current roles and their permissions.
 
-|                                | Superadmin | Program admin | Program editor | Course admin | Course editor |  User | Stranger |
+|         **Programs**           | Superadmin | Program admin | Program editor | Course admin | Course editor |  User | Stranger |
 |--------------------------------|:----------:|:-------------:|:--------------:|:------------:|:-------------:|:-----:|:--------:|
-| **Programs**                   |            |               |                |              |               |       |          |
 | Creating programs              |      x     |               |                |              |               |       |          |
 | Deleting Programs              |      x     |       x       |                |              |               |       |          |
 | Managing program permissions   |      x     |       x       |                |              |               |       |          |
@@ -12,9 +11,8 @@ The following are the current roles and their permissions.
 | Viewing program courses        |      x     |       x       |        x       |       x      |       x       |   x   |          |
 | Viewing program attributes     |      x     |       x       |        x       |       x      |       x       |   x   |          |
 
-|                                | Superadmin | Program admin | Program editor | Course admin | Course editor |  User | Stranger |
+|     **Courses**                | Superadmin | Program admin | Program editor | Course admin | Course editor |  User | Stranger |
 |--------------------------------|:----------:|:-------------:|:--------------:|:------------:|:-------------:|:-----:|:--------:|
-| **Courses**                    |            |               |                |              |               |       |          |
 | Creating courses               |      x     |       x       |        x       |              |               |       |          |
 | Deleting courses               |      x     |       x       |        x       |              |               |       |          |
 | (De)Archiving courses          |      x     |       x       |        x       |       x      |               |       |          |
