@@ -11,6 +11,9 @@ The following are the current roles and their permissions.
 | Viewing program admins/editors |      x     |       x       |        x       |       x      |       x       |   x   |          |
 | Viewing program courses        |      x     |       x       |        x       |       x      |       x       |   x   |          |
 | Viewing program attributes     |      x     |       x       |        x       |       x      |       x       |   x   |          |
+
+|                                | Superadmin | Program admin | Program editor | Course admin | Course editor |  User | Stranger |
+|--------------------------------|:----------:|:-------------:|:--------------:|:------------:|:-------------:|:-----:|:--------:|
 | **Courses**                    |            |               |                |              |               |       |          |
 | Creating courses               |      x     |       x       |        x       |              |               |       |          |
 | Deleting courses               |      x     |       x       |        x       |              |               |       |          |
