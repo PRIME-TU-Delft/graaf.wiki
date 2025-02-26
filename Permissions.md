@@ -3,13 +3,13 @@ The following are the current roles and their permissions.
 |                     | **Programs**                   | Superadmin | Program admin | Program editor | Course admin | Course editor | User |
 | ------------------- | ------------------------------ | :--------: | :-----------: | :------------: | :----------: | :-----------: | :--: |
 | <a id="p1"> P1 </a> | Creating programs              |     x      |               |                |              |               |      |
-| <a id="p2"> P1 </a> | Deleting Programs              |     x      |       x       |                |              |               |      |
-| <a id="p3"> P1 </a> | Managing program permissions   |     x      |       x       |                |              |               |      |
-| <a id="p4"> P1 </a> | Managing program attributes    |     x      |       x       |                |              |               |      |
-| <a id="p5"> P1 </a> | Managing assigned courses      |     x      |       x       |       x        |              |               |      |
-| <a id="p6"> P1 </a> | Viewing program admins/editors |     x      |       x       |       x        |      x       |       x       |  x   |
-| <a id="p7"> P1 </a> | Viewing program courses        |     x      |       x       |       x        |      x       |       x       |  x   |
-| <a id="p8"> P1 </a> | Viewing program attributes     |     x      |       x       |       x        |      x       |       x       |  x   |
+| <a id="p2"> P2 </a> | Deleting Programs              |     x      |       x       |                |              |               |      |
+| <a id="p3"> P3 </a> | Managing program permissions   |     x      |       x       |                |              |               |      |
+| <a id="p4"> P4 </a> | Managing program attributes    |     x      |       x       |                |              |               |      |
+| <a id="p5"> P5 </a> | Managing assigned courses      |     x      |       x       |       x        |              |               |      |
+| <a id="p6"> P6 </a> | Viewing program admins/editors |     x      |       x       |       x        |      x       |       x       |  x   |
+| <a id="p7"> P7 </a> | Viewing program courses        |     x      |       x       |       x        |      x       |       x       |  x   |
+| <a id="p8"> P8 </a> | Viewing program attributes     |     x      |       x       |       x        |      x       |       x       |  x   |
 
 |                       |          **Courses**          | Superadmin | Program admin | Program editor | Course admin | Course editor | User |
 | --------------------- | :---------------------------: | :--------: | :-----------: | :------------: | :----------: | :-----------: | ---- |
