@@ -18,10 +18,10 @@ The following are the current roles and their permissions.
 | <a id="c3"> C3 </a>   |     (De)Archiving courses     |     x      |       x       |       x        |      x       |               |      |
 | <a id="c4"> C4 </a>   |  Managing course permissions  |     x      |       x       |       x        |      x       |               |      |
 | <a id="c5"> C5 </a>   |  Managing course attributes   |     x      |       x       |       x        |      x       |               |      |
+| <a id="c7"> C7 </a>   | Deleting/Update links (attr)  |     x      |       x       |       x        |      x       |               |      |
 | <a id="c6"> C6 </a>   |   Creating/deleting graphs    |     x      |       x       |       x        |      x       |       x       |      |
-| <a id="c7"> C7 </a>   |    Creating/deleting links    |     x      |       x       |       x        |      x       |       x       |      |
 | <a id="c8"> C8 </a>   |   Managing graph attributes   |     x      |       x       |       x        |      x       |       x       |      |
-| <a id="c9"> C9 </a>   |   Managing link attributes    |     x      |       x       |       x        |      x       |       x       |      |
+| <a id="c9"> C9 </a>   |         Creating link         |     x      |       x       |       x        |      x       |       x       |      |
 | <a id="c10"> C10 </a> |        Editing graphs         |     x      |       x       |       x        |      x       |       x       |      |
 | <a id="c11"> C11 </a> | Viewing course admins/editors |     x      |       x       |       x        |      x       |       x       | x    |
 | <a id="c12"> C12 </a> |  Viewing course links/graphs  |     x      |       x       |       x        |      x       |       x       | x    |
